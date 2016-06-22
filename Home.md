@@ -1,0 +1,19 @@
+Welcome to the iroc wiki!
+Package: iroc
+Type: Package
+Title: Calculate and Plot the ROC curve
+Version: 0.1.0
+Authors@R: person("Li", "Yi", email = "liyistat@gmail.com",
+                  role = c("aut", "cre"))
+Description: Calculate the accuracy,sensitivity,specificity (set the threshold
+    to the top left corner of the graph) of the Receiver operating characteristic
+    (ROC) curve. Plot the ROC curve and calculate the area under the curve (AUC). I
+    also provide the Confidence intervals (CI) for AUC using DeLong's Method.
+Imports:
+    ROCR,
+    pROC
+Suggests:
+    caret
+License: GPL-2
+LazyData: TRUE
+RoxygenNote: 5.0.1
